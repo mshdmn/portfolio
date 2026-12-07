@@ -41,7 +41,7 @@ python3 -m http.server 8080
 
 | Файл | Что на экране |
 | --- | --- |
-| `img/case-sports-1.svg` | Флагман, закладки (ещё и в шапке героя) |
+| `img/case-sports-1.svg` | Флагман, закладки |
 | `img/case-sports-2.svg` | Флагман, поддержка |
 | `img/case-sports-3.svg` | Флагман, главная |
 | `img/case-ali-1.svg` | Чекаут, корзина |
@@ -51,8 +51,10 @@ python3 -m http.server 8080
 | `img/case-mts-2.svg` | МТС Финтех, операции |
 | `img/case-alfa-1.svg` | Альфа-Банк, обзор |
 | `img/case-alfa-2.svg` | Альфа-Банк, сценарий |
-| `img/portrait.svg` | Монограмма вместо фото |
-| `img/artifact-1.svg` … `artifact-6.svg` | Галерея артефактов |
+| `img/portrait.svg` | Силуэт в шапке. Замените файл своей фотографией, имя можно оставить |
+| `img/float-1.svg` … `float-3.svg` | Значки вокруг портрета |
+| `img/tile-a.svg` … `tile-g.svg` | Плитки блока «Из практики» |
+| `img/artifact-1.svg` … `artifact-6.svg` | Старые заготовки, на странице не обязательны |
 | `img/og.png` | Картинка для соцсетей |
 | `img/favicon.svg`, `img/favicon.png` | Иконка вкладки |
 
@@ -67,5 +69,6 @@ python3 -m http.server 8080
 ## Стили и шрифты
 
 - Внешний вид: `css/styles.css`
-- Поведение (меню, появление блоков, год в подвале): `js/main.js`
-- Шрифты Manrope (заголовки) и Onest (текст), кириллица и латиница, лежат в `fonts/`. Лицензия SIL OFL: `fonts/OFL-Manrope.txt`, `fonts/OFL-Onest.txt`.
+- Поведение (кадры в блоке «подход», лента экранов, подсказки плиток, год в подвале): `js/main.js`
+- Шрифт текста — Onest. Рукописный заголовок «Из практики» — Marck Script. Файлы в `fonts/`, лицензия SIL OFL: `fonts/OFL-Onest.txt`, `fonts/OFL-MarckScript.txt`. Manrope тоже лежит в папке, на странице не используется.
+- Нижние кнопки «Написать в тг» и «Телеграм канал» ведут на `https://t.me/username` — замените обе ссылки.

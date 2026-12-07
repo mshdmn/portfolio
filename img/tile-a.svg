@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640">
+  <rect width="800" height="640" fill="#101610"/>
+  <rect x="48" y="48" width="704" height="544" rx="36" fill="#172117"/>
+  <text x="80" y="150" fill="#9aaa96" font-family="Liberation Sans, sans-serif" font-size="28" font-weight="600">Сегодня</text>
+  <text x="80" y="280" fill="#fff" font-family="Liberation Sans, sans-serif" font-size="120" font-weight="700">2 : 1</text>
+  <text x="80" y="360" fill="#d6ff4a" font-family="Liberation Sans, sans-serif" font-size="28" font-weight="600">прямой эфир</text>
+  <text x="80" y="470" fill="#9aaa96" font-family="Liberation Sans, sans-serif" font-size="24">Флагман</text>
+</svg>

@@ -1,52 +1,58 @@
 (function () {
-  var header = document.querySelector(".site-header");
-  var toggle = document.querySelector(".nav-toggle");
-  var nav = document.querySelector(".nav");
+  var stage = document.querySelector("[data-stage]");
+  if (stage) {
+    var frames = Array.prototype.slice.call(stage.querySelectorAll("img"));
+    var index = 0;
+    var prev = document.querySelector("[data-prev]");
+    var next = document.querySelector("[data-next]");
 
-  function closeNav() {
-    if (!nav || !toggle) return;
-    nav.classList.remove("is-open");
-    toggle.setAttribute("aria-expanded", "false");
+    function show(nextIndex) {
+      index = (nextIndex + frames.length) % frames.length;
+      frames.forEach(function (frame, frameIndex) {
+        frame.hidden = frameIndex !== index;
+      });
+    }
+
+    show(0);
+    if (prev) prev.addEventListener("click", function () { show(index - 1); });
+    if (next) next.addEventListener("click", function () { show(index + 1); });
   }
 
-  if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      var open = !nav.classList.contains("is-open");
-      nav.classList.toggle("is-open", open);
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
+  var reel = document.querySelector(".reel");
+  if (reel) {
+    var dragging = false;
+    var startX = 0;
+    var startScroll = 0;
 
-    nav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", closeNav);
+    reel.addEventListener("pointerdown", function (event) {
+      if (event.pointerType !== "mouse") return;
+      dragging = true;
+      startX = event.clientX;
+      startScroll = reel.scrollLeft;
+      reel.classList.add("is-drag");
+      reel.setPointerCapture(event.pointerId);
     });
-
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") closeNav();
+    reel.addEventListener("pointermove", function (event) {
+      if (!dragging) return;
+      reel.scrollLeft = startScroll - (event.clientX - startX);
     });
+    function endDrag() {
+      dragging = false;
+      reel.classList.remove("is-drag");
+    }
+    reel.addEventListener("pointerup", endDrag);
+    reel.addEventListener("pointercancel", endDrag);
   }
 
-  if (header) {
-    var onScroll = function () {
-      header.classList.toggle("is-scrolled", window.scrollY > 8);
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-  }
-
-  var items = document.querySelectorAll(".reveal");
-
-  function revealInView() {
-    var limit = (window.innerHeight || 800) * 0.94;
-    items.forEach(function (item) {
-      if (item.classList.contains("is-in")) return;
-      var rect = item.getBoundingClientRect();
-      if (rect.top < limit && rect.bottom > 40) item.classList.add("is-in");
+  document.querySelectorAll(".tile").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var on = !tile.classList.contains("is-on");
+      document.querySelectorAll(".tile.is-on").forEach(function (other) {
+        other.classList.remove("is-on");
+      });
+      tile.classList.toggle("is-on", on);
     });
-  }
-
-  revealInView();
-  window.addEventListener("scroll", revealInView, { passive: true });
-  window.addEventListener("resize", revealInView);
+  });
 
   var year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());

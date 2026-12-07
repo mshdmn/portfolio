@@ -6,7 +6,7 @@
   <title>Михаил Дёмин — продуктовый дизайнер</title>
   <meta name="description" content="Михаил Дёмин — Senior / Lead Product Designer из Москвы. 13+ лет: Sports.ru, AliExpress Россия, МТС Финтех, Альфа-Банк.">
   <meta name="author" content="Михаил Дёмин">
-  <meta name="theme-color" content="#070708">
+  <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://mshdmn.github.io/portfolio/">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -27,12 +27,10 @@
   <meta name="twitter:description" content="Senior / Lead Product Designer из Москвы. 13+ лет в дизайне.">
   <meta name="twitter:image" content="https://mshdmn.github.io/portfolio/img/og.png">
 
-  <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/marck-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
-  <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,418 +39,337 @@
     "alternateName": "Mikhail Demin",
     "jobTitle": "Senior / Lead Product Designer",
     "url": "https://mshdmn.github.io/portfolio/",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Москва",
-      "addressCountry": "RU"
-    }
+    "address": { "@type": "PostalAddress", "addressLocality": "Москва", "addressCountry": "RU" }
   }
   </script>
 </head>
 <body>
   <a class="skip" href="#content">К содержанию</a>
-  <header class="site-header">
-    <div class="wrap bar">
-      <a class="logo" href="#top">Михаил Дёмин</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">Меню</span>
-        <span class="burger" aria-hidden="true"></span>
-      </button>
-      <nav class="nav" id="site-nav" aria-label="Разделы">
-        <a href="#cases">Кейсы</a>
-        <a href="#experience">Опыт</a>
-        <a href="#approach">Подход</a>
-        <a href="#reviews">Отзывы</a>
-        <a href="#artifacts">Артефакты</a>
-        <a href="#contact">Контакты</a>
-      </nav>
-    </div>
-  </header>
-
   <main id="content">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <div class="hero-top">
-          <div class="hero-copy">
-            <p class="idx">Портфолио</p>
-            <h1>Михаил<br>Дёмин</h1>
-            <p class="role">Senior / Lead Product Designer · Москва · 13+ лет</p>
-            <p class="intro">Проектирую интерфейсы продуктов с большой аудиторией. Сейчас — новое приложение Sports.ru «Флагман».</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#cases">Кейсы
-                <svg class="arr" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 3v8M5 8l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="btn btn-ghost" href="#contact">Контакты</a>
-            </div>
-          </div>
-          <figure class="hero-lead">
-            <img src="img/case-sports-3.svg" width="390" height="844" alt="Заглушка главного экрана «Флагмана»" fetchpriority="high">
-          </figure>
+    <header class="hero col">
+      <div class="hero-art">
+        <span class="orb" aria-hidden="true"></span>
+        <img class="float f1" src="img/float-1.svg" alt="" width="128" height="128">
+        <img class="float f2" src="img/float-2.svg" alt="" width="128" height="128">
+        <img class="float f3" src="img/float-3.svg" alt="" width="128" height="128">
+        <img class="portrait" src="img/portrait.svg" width="520" height="640" alt="Силуэт-заглушка. Замените файл img/portrait.svg своей фотографией.">
+      </div>
+      <p class="who">
+        <span>Михаил Дёмин</span>
+        <span>Senior / Lead Product Designer</span>
+        <span>дизайнер из Москвы</span>
+        <span>приложения, финтех и e-commerce</span>
+      </p>
+      <ul class="badges">
+        <li>Sports.ru</li>
+        <li>AliExpress</li>
+        <li>МТС Финтех</li>
+        <li class="accent">13+ лет</li>
+      </ul>
+    </header>
+
+    <section class="col block" id="case-sports">
+      <article class="case">
+        <div class="case-copy">
+          <h2>Закладки и поддержка в новом приложении Sports.ru «Флагман»</h2>
+          <ul class="checks">
+            <li>Закладки — возврат к материалам и матчам.</li>
+            <li>Форма поддержки внутри приложения.</li>
+            <li>Дизайн для iOS и Android, 2025–2026.</li>
+          </ul>
+          <ul class="pills" aria-label="Метрики-заглушки">
+            <li>+XX% конверсия <span class="fish">рыба</span></li>
+            <li>+XX% retention <span class="fish">рыба</span></li>
+            <li>CSAT X,X <span class="fish">рыба</span></li>
+          </ul>
         </div>
-        <div class="film" aria-label="Экраны-заглушки">
-          <figure><img src="img/case-sports-3.svg" width="390" height="844" alt="Заглушка главного экрана «Флагмана»" fetchpriority="high"></figure>
-          <figure><img src="img/case-sports-1.svg" width="390" height="844" alt="Заглушка экрана «Закладки»"></figure>
-          <figure><img src="img/case-ali-1.svg" width="390" height="844" alt="Заглушка экрана корзины"></figure>
-          <figure><img src="img/case-mts-1.svg" width="390" height="844" alt="Заглушка финансового экрана"></figure>
+        <div class="case-phone" aria-hidden="true">
+          <div class="iphone">
+            <img src="img/case-sports-3.svg" width="390" height="844" alt="">
+          </div>
         </div>
-        <dl class="places">
-          <div>
-            <dt>Сейчас</dt>
-            <dd>Sports.ru</dd>
-          </div>
-          <div>
-            <dt>2024–2025</dt>
-            <dd>AliExpress Россия · МТС Финтех</dd>
-          </div>
-          <div>
-            <dt>Ранее</dt>
-            <dd>Альфа-Банк · Inc. Russia · ADV · TBWA · Brandshop</dd>
-          </div>
-          <div>
-            <dt>Клиенты агентств</dt>
-            <dd>adidas · ЦУМ · Peugeot</dd>
-          </div>
-        </dl>
+      </article>
+    </section>
+
+    <section class="col block" id="practice">
+      <h2 class="script">Из практики</h2>
+      <div class="bento">
+        <button class="tile a" type="button" aria-label="Главный экран «Флагмана», картинка-заглушка">
+          <img src="img/tile-a.svg" alt="">
+          <span class="tip">Главная «Флагмана»</span>
+        </button>
+        <button class="tile b" type="button" aria-label="Иконка приложения, заглушка">
+          <img src="img/tile-b.svg" alt="">
+          <span class="tip">Иконка · рыба</span>
+        </button>
+        <button class="tile c" type="button" aria-label="Знак для спортивного сценария, заглушка">
+          <img src="img/tile-c.svg" alt="">
+          <span class="tip">Знак матча</span>
+        </button>
+        <button class="tile d" type="button" aria-label="Плакат «Флагман»">
+          <img src="img/tile-d.svg" alt="">
+          <span class="tip">iOS и Android</span>
+        </button>
+        <button class="tile e" type="button" aria-label="Плашка чекаута AliExpress">
+          <img src="img/tile-e.svg" alt="">
+          <span class="tip">Редизайн чекаута</span>
+        </button>
+        <button class="tile f" type="button" aria-label="Карточки товара, заглушка">
+          <img src="img/tile-f.svg" alt="">
+          <span class="tip">Корзина · рыба</span>
+        </button>
+        <button class="tile g" type="button" aria-label="График финансового сценария, заглушка">
+          <img src="img/tile-g.svg" alt="">
+          <span class="tip">МТС Финтех</span>
+        </button>
       </div>
     </section>
 
-    <section class="section" id="cases">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">01 — Кейсы</p>
-          <h2>Избранная работа</h2>
-          <p class="lede">Четыре фрагмента практики. Слово «рыба» — место под вашу цифру или формулировку.</p>
-        </header>
-      </div>
-
-      <div class="stack">
-      <article class="case reveal" id="case-sports">
-        <div class="case-copy">
-          <p class="kicker"><span>01</span> Sports.ru · Senior Product Designer · 2025–2026</p>
-          <h3>Закладки и поддержка в новом приложении «Флагман»</h3>
-          <ul class="points">
-            <li>Закладки — возврат к материалам и матчам.</li>
-            <li>Форма поддержки внутри приложения.</li>
-            <li>Дизайн для iOS и Android.</li>
-          </ul>
-          <ul class="metrics" aria-label="Метрики-заглушки">
-            <li><span class="metric-value">+XX%</span> Конверсия <span class="fish" title="Заглушка — замените на факт">рыба</span></li>
-            <li><span class="metric-value">+XX%</span> Retention <span class="fish" title="Заглушка — замените на факт">рыба</span></li>
-            <li><span class="metric-value">X,X</span> CSAT <span class="fish" title="Заглушка — замените на факт">рыба</span></li>
-          </ul>
+    <section class="col block" id="approach">
+      <div class="split">
+        <div class="stage-wrap">
+          <div class="stage" data-stage>
+            <img src="img/case-sports-1.svg" alt="Заглушка экрана «Закладки»" width="390" height="844">
+            <img src="img/case-ali-1.svg" alt="Заглушка экрана корзины" width="390" height="844" hidden>
+            <img src="img/case-mts-1.svg" alt="Заглушка финансового экрана" width="390" height="844" hidden>
+          </div>
+          <div class="arrows">
+            <button type="button" data-prev aria-label="Предыдущий кадр">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" data-next aria-label="Следующий кадр">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
         </div>
-        <div class="shots shots-3">
+        <article class="panel-card">
+          <h2>Сначала путь человека, потом экран</h2>
+          <ul class="checks">
+            <li>Сценарий, повторные действия и краевые состояния.</li>
+            <li>iOS и Android расходятся в привычках, не в задаче.</li>
+            <li>Ограничение и компромисс можно обсудить.</li>
+          </ul>
+          <div class="thumbs">
             <figure>
-              <img src="img/case-sports-3.svg" width="390" height="844" alt="Заглушка главного экрана «Флагмана»" loading="lazy">
-              <figcaption>Главная</figcaption>
+              <img src="img/case-sports-2.svg" alt="Заглушка экрана поддержки" width="390" height="844">
+              <figcaption>2025</figcaption>
             </figure>
             <figure>
-              <img src="img/case-sports-1.svg" width="390" height="844" alt="Заглушка экрана «Закладки»" loading="lazy">
-              <figcaption>Закладки</figcaption>
-            </figure>
-            <figure>
-              <img src="img/case-sports-2.svg" width="390" height="844" alt="Заглушка экрана «Поддержка»" loading="lazy">
-              <figcaption>Поддержка</figcaption>
+              <img src="img/case-ali-2.svg" alt="Заглушка экрана оплаты" width="390" height="844">
+              <figcaption>2024</figcaption>
             </figure>
           </div>
-      </article>
+          <p class="note">Формулировки подхода — черновик. <span class="fish">рыба</span></p>
+        </article>
+      </div>
+    </section>
 
-      <article class="case reveal" id="case-ali">
+    <section class="reel-wrap" aria-label="Экраны">
+      <div class="reel">
+        <figure class="shot dark"><img src="img/case-sports-1.svg" alt="Заглушка: закладки" width="390" height="844"></figure>
+        <figure class="shot light wide"><img src="img/case-ali-1.svg" alt="Заглушка: корзина" width="390" height="844"></figure>
+        <figure class="shot ink"><img src="img/case-mts-1.svg" alt="Заглушка: счёт" width="390" height="844"></figure>
+        <figure class="shot paper"><img src="img/case-alfa-1.svg" alt="Заглушка: обзор" width="390" height="844"></figure>
+        <figure class="shot dark"><img src="img/case-sports-2.svg" alt="Заглушка: поддержка" width="390" height="844"></figure>
+        <figure class="shot light"><img src="img/case-ali-3.svg" alt="Заглушка: заказ оформлен" width="390" height="844"></figure>
+      </div>
+    </section>
+
+    <section class="col block" id="case-ali">
+      <article class="case">
         <div class="case-copy">
-          <p class="kicker"><span>02</span> AliExpress Россия · Lead Product Designer · ноябрь 2024 – февраль 2025</p>
-          <h3>Редизайн чекаута</h3>
-          <ul class="points">
-            <li>Пересобрал оформление заказа: от корзины до оплаты.</li>
+          <h2>Редизайн чекаута AliExpress Россия</h2>
+          <ul class="checks">
+            <li>Пересобрал оформление заказа: от корзины до оплаты. Ноябрь 2024 – февраль 2025.</li>
             <li><span class="fish">рыба</span> Меньше шагов до подтверждения заказа.</li>
             <li><span class="fish">рыба</span> Понятные ошибки и способы оплаты.</li>
           </ul>
-          <ul class="metrics" aria-label="Метрики-заглушки">
-            <li><span class="metric-value">+XX%</span> Конверсия в оплату <span class="fish">рыба</span></li>
-            <li><span class="metric-value">−XX%</span> Время оформления <span class="fish">рыба</span></li>
-            <li><span class="metric-value">−XX%</span> Ошибки <span class="fish">рыба</span></li>
+          <ul class="pills" aria-label="Метрики-заглушки">
+            <li>+XX% в оплату <span class="fish">рыба</span></li>
+            <li>−XX% время <span class="fish">рыба</span></li>
+            <li>−XX% ошибки <span class="fish">рыба</span></li>
           </ul>
         </div>
-        <div class="shots shots-3">
-            <figure>
-              <img src="img/case-ali-1.svg" width="390" height="844" alt="Заглушка экрана корзины" loading="lazy">
-              <figcaption>Корзина</figcaption>
-            </figure>
-            <figure>
-              <img src="img/case-ali-2.svg" width="390" height="844" alt="Заглушка экрана чекаута" loading="lazy">
-              <figcaption>Оплата</figcaption>
-            </figure>
-            <figure>
-              <img src="img/case-ali-3.svg" width="390" height="844" alt="Заглушка экрана подтверждения заказа" loading="lazy">
-              <figcaption>Готово</figcaption>
-            </figure>
+        <div class="case-phone" aria-hidden="true">
+          <div class="iphone">
+            <img src="img/case-ali-2.svg" width="390" height="844" alt="">
           </div>
+        </div>
       </article>
+    </section>
 
-        <article class="case reveal" id="case-mts">
+    <section class="col block" id="case-mts">
+      <article class="case case-fit">
         <div class="case-copy">
-          <p class="kicker"><span>03</span> МТС Финтех · Lead Product Designer · март – июнь 2024</p>
-          <h3>Финансовые продукты в экосистеме МТС</h3>
-          <ul class="points">
-            <li>Продуктовый дизайн финансовых сценариев внутри экосистемы.</li>
+          <h2>Финансовые сценарии в экосистеме МТС</h2>
+          <p class="lead">Lead Product Designer, март – июнь 2024. Продуктовый дизайн финансовых сценариев внутри экосистемы.</p>
+          <ul class="checks">
             <li><span class="fish">рыба</span> Подключение продукта и первые шаги.</li>
             <li><span class="fish">рыба</span> Статусы операций и пустые состояния.</li>
           </ul>
-          <ul class="metrics" aria-label="Метрики-заглушки">
-            <li><span class="metric-value">+XX%</span> Активация <span class="fish">рыба</span></li>
-            <li><span class="metric-value">+XX%</span> Завершение сценария <span class="fish">рыба</span></li>
-            <li><span class="metric-value">−XX%</span> Обращения <span class="fish">рыба</span></li>
+          <ul class="pills" aria-label="Метрики-заглушки">
+            <li>+XX% активация <span class="fish">рыба</span></li>
+            <li>+XX% до конца <span class="fish">рыба</span></li>
+            <li>−XX% обращения <span class="fish">рыба</span></li>
           </ul>
         </div>
-        <div class="shots shots-2">
-            <figure>
-              <img src="img/case-mts-1.svg" width="390" height="844" alt="Заглушка экрана финансового продукта" loading="lazy">
-              <figcaption>Продукт</figcaption>
-            </figure>
-            <figure>
-              <img src="img/case-mts-2.svg" width="390" height="844" alt="Заглушка списка операций" loading="lazy">
-              <figcaption>Операции</figcaption>
-            </figure>
+        <div class="widget">
+          <div class="drop">
+            <span class="drop-mark" aria-hidden="true"></span>
+            <p>Пустое состояние</p>
+            <p class="fine">Сюда — ваш экран. <span class="fish">рыба</span></p>
           </div>
+          <div class="stats">
+            <div><span>Операции</span><strong>00</strong></div>
+            <div><span>Статусы</span><strong>3</strong></div>
+          </div>
+          <span class="widget-btn">Открыть сценарий</span>
+        </div>
       </article>
+    </section>
 
-        <article class="case reveal" id="case-alfa">
+    <section class="col block" id="case-alfa">
+      <article class="case">
         <div class="case-copy">
-          <p class="kicker"><span>04</span> Альфа-Банк · ранее</p>
-          <h3>Продуктовый дизайн в Альфа-Банке</h3>
-          <p class="note">Из фактов здесь только место работы. Текст и цифры — <span class="fish">рыба</span>, замените на свой кейс.</p>
-          <ul class="points">
+          <h2>Продуктовый дизайн в Альфа-Банке</h2>
+          <p class="lead">Из фактов здесь только место работы. Текст ниже — <span class="fish">рыба</span>.</p>
+          <ul class="checks">
             <li><span class="fish">рыба</span> Ключевой сценарий и для кого он.</li>
             <li><span class="fish">рыба</span> Что изменилось в опыте.</li>
             <li><span class="fish">рыба</span> Результат одной фразой.</li>
           </ul>
-          <ul class="metrics" aria-label="Метрики-заглушки">
-            <li><span class="metric-value">+XX%</span> MAU <span class="fish">рыба</span></li>
-            <li><span class="metric-value">+XX%</span> Удержание <span class="fish">рыба</span></li>
-            <li><span class="metric-value">+XX</span> NPS <span class="fish">рыба</span></li>
+          <ul class="pills" aria-label="Метрики-заглушки">
+            <li>+XX% MAU <span class="fish">рыба</span></li>
+            <li>+XX% удержание <span class="fish">рыба</span></li>
           </ul>
         </div>
-        <div class="shots shots-2">
-            <figure>
-              <img src="img/case-alfa-1.svg" width="390" height="844" alt="Заглушка обзорного экрана" loading="lazy">
-              <figcaption>Обзор</figcaption>
-            </figure>
-            <figure>
-              <img src="img/case-alfa-2.svg" width="390" height="844" alt="Заглушка сценария перевода" loading="lazy">
-              <figcaption>Сценарий</figcaption>
-            </figure>
+        <div class="case-phone" aria-hidden="true">
+          <div class="iphone">
+            <img src="img/case-alfa-2.svg" width="390" height="844" alt="">
           </div>
+        </div>
       </article>
+    </section>
+
+    <section class="col block" id="experience">
+      <h2 class="center">Опыт</h2>
+      <ul class="jobs">
+        <li>
+          <p class="role"><a href="#case-sports">Sports.ru</a> · Senior Product Designer</p>
+          <p class="when">2025–2026</p>
+          <p>Новое мобильное приложение «Флагман» для iOS и Android: закладки, форма поддержки и другие сценарии.</p>
+        </li>
+        <li>
+          <p class="role"><a href="#case-ali">AliExpress Россия</a> · Lead Product Designer</p>
+          <p class="when">ноябрь 2024 – февраль 2025</p>
+          <p>Редизайн чекаута.</p>
+        </li>
+        <li>
+          <p class="role"><a href="#case-mts">МТС Финтех</a> · Lead Product Designer</p>
+          <p class="when">март – июнь 2024</p>
+          <p>Финансовые продукты в экосистеме МТС.</p>
+        </li>
+        <li>
+          <p class="role"><a href="#case-alfa">Альфа-Банк</a></p>
+          <p class="when">роль и даты — <span class="fish">рыба</span></p>
+          <p>Продуктовый дизайн. Команду, продукт и годы добавьте сюда.</p>
+        </li>
+        <li>
+          <p class="role">Inc. Russia</p>
+          <p class="when">роль и даты — <span class="fish">рыба</span></p>
+          <p>Место работы из биографии. Детали — на замену.</p>
+        </li>
+        <li>
+          <p class="role">ADV · TBWA · Brandshop</p>
+          <p class="when">роли и годы — <span class="fish">рыба</span></p>
+          <p>Клиенты агентств: adidas, ЦУМ, Peugeot.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="col block" id="reviews">
+      <h2 class="center">Отзывы</h2>
+      <p class="center sub">Три с лишним примера, как может звучать блок. Это не реальные люди и не реальные цитаты. <span class="fish">рыба</span></p>
+      <div class="quotes">
+        <figure class="quote">
+          <figcaption>
+            <span class="ava" aria-hidden="true">ИФ</span>
+            <span><strong>Имя Фамилия</strong><em>Head of Design · рыба</em></span>
+          </figcaption>
+          <blockquote>Михаил собирает сложный сценарий в спокойный интерфейс и не теряет нить на ревью. С ним удобно спорить о задаче: он приходит с вариантами, а не с одним экраном.</blockquote>
+        </figure>
+        <figure class="quote">
+          <figcaption>
+            <span class="ava ava-b" aria-hidden="true">ИФ</span>
+            <span><strong>Имя Фамилия</strong><em>Head of Product · рыба</em></span>
+          </figcaption>
+          <blockquote>На чекауте и финансовых сценариях важно довести флоу до конца. Михаил держит крайние состояния и разговаривает с разработкой на одном языке.</blockquote>
+        </figure>
+        <figure class="quote">
+          <figcaption>
+            <span class="ava ava-c" aria-hidden="true">ИФ</span>
+            <span><strong>Имя Фамилия</strong><em>Design Director · рыба</em></span>
+          </figcaption>
+          <blockquote>Сильный продуктовый дизайнер рядом с командой: помогает формулировать задачу и быстро проверяет гипотезу в макете.</blockquote>
+        </figure>
+        <figure class="quote">
+          <figcaption>
+            <span class="ava ava-d" aria-hidden="true">ИФ</span>
+            <span><strong>Имя Фамилия</strong><em>Product Lead · рыба</em></span>
+          </figcaption>
+          <blockquote>Сложный кусок чекаута разобрали на понятные шаги. Пустые состояния и ошибки не остались «на потом».</blockquote>
+        </figure>
+        <figure class="quote">
+          <figcaption>
+            <span class="ava ava-e" aria-hidden="true">ИФ</span>
+            <span><strong>Имя Фамилия</strong><em>Engineering Manager · рыба</em></span>
+          </figcaption>
+          <blockquote>Макеты приходили с краевыми случаями, поэтому сборка не расползалась на ревью. Замените эту цитату настоящей.</blockquote>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="experience">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">02 — Опыт</p>
-          <h2>Где работал</h2>
-          <p class="lede">Роли и даты, которые есть в фактах. Где их нет — пометка «рыба».</p>
-        </header>
-        <div class="jobs">
-          <article class="job reveal">
-            <p class="when">2025–2026</p>
-            <div>
-              <h3><a href="#case-sports">Sports.ru</a></h3>
-              <p class="role-line">Senior Product Designer</p>
-              <p>Новое мобильное приложение «Флагман» для iOS и Android: закладки, форма поддержки и другие сценарии.</p>
-            </div>
-          </article>
-          <article class="job reveal">
-            <p class="when">ноябрь 2024 –<br>февраль 2025</p>
-            <div>
-              <h3><a href="#case-ali">AliExpress Россия</a></h3>
-              <p class="role-line">Lead Product Designer</p>
-              <p>Редизайн чекаута.</p>
-            </div>
-          </article>
-          <article class="job reveal">
-            <p class="when">март – июнь 2024</p>
-            <div>
-              <h3><a href="#case-mts">МТС Финтех</a></h3>
-              <p class="role-line">Lead Product Designer</p>
-              <p>Финансовые продукты в экосистеме МТС.</p>
-            </div>
-          </article>
-          <article class="job reveal">
-            <p class="when">ранее</p>
-            <div>
-              <h3><a href="#case-alfa">Альфа-Банк</a></h3>
-              <p class="role-line">Роль и даты — <span class="fish">рыба</span></p>
-              <p>Продуктовый дизайн. Команду, продукт и годы добавьте сюда.</p>
-            </div>
-          </article>
-          <article class="job reveal">
-            <p class="when">ранее</p>
-            <div>
-              <h3>Inc. Russia</h3>
-              <p class="role-line">Роль и даты — <span class="fish">рыба</span></p>
-              <p>Место работы из биографии. Детали — на замену.</p>
-            </div>
-          </article>
-          <article class="job reveal">
-            <p class="when">ранее</p>
-            <div>
-              <h3>ADV · TBWA · Brandshop</h3>
-              <p class="role-line">Агентский опыт · роли и годы — <span class="fish">рыба</span></p>
-              <p>Клиенты агентств: adidas, ЦУМ, Peugeot.</p>
-            </div>
-          </article>
-        </div>
+    <section class="block" id="artifacts">
+      <div class="col">
+        <h2 class="center">Дизайн-артефакты</h2>
+        <p class="center sub">Фрагменты интерфейсов и заготовки. Замените картинки своими файлами в папке img.</p>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <div class="piece phone-bit p1"><img src="img/case-sports-3.svg" alt=""></div>
+        <img class="piece p2" src="img/tile-b.svg" alt="">
+        <img class="piece p3" src="img/tile-d.svg" alt="">
+        <div class="piece card-bit p4"><strong>+XX%</strong><span>метрика · рыба</span></div>
+        <div class="piece dots p5"><i></i><i></i><i></i><i></i><i></i></div>
+        <img class="piece p6" src="img/case-ali-1.svg" alt="">
+        <img class="piece p7" src="img/tile-g.svg" alt="">
+        <div class="piece phone-bit p8"><img src="img/case-mts-2.svg" alt=""></div>
+        <div class="piece card-bit p9"><strong>Аа</strong><span>Onest</span></div>
+        <img class="piece p10" src="img/tile-c.svg" alt="">
       </div>
     </section>
 
-    <section class="section" id="approach">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">03 — Подход</p>
-          <h2>О себе</h2>
-        </header>
-        <div class="about">
-          <div class="reveal">
-            <p class="lede">Я Михаил Дёмин, продуктовый дизайнер из Москвы. В профессии 13+ лет: от задач в ADV, TBWA и Brandshop до ведущих ролей в Альфа-Банке, МТС Финтех, AliExpress Россия и Sports.ru.</p>
-            <div class="principles">
-              <article class="principle">
-                <span>01</span>
-                <h3>Сначала путь</h3>
-                <p>Сценарий, повторные действия и краевые состояния. Экран собирает это в ясную форму.</p>
-              </article>
-              <article class="principle">
-                <span>02</span>
-                <h3>Две платформы, одна логика</h3>
-                <p>iOS и Android расходятся в привычках, но не в задаче человека. На «Флагмане» это одна продуктовая история.</p>
-              </article>
-              <article class="principle">
-                <span>03</span>
-                <h3>Решение можно обсудить</h3>
-                <p>Ограничение, компромисс и что считаем успехом. Цифры в кейсах пока помечены как рыба — место под реальный эффект.</p>
-              </article>
-            </div>
-            <p class="note">Формулировки подхода — черновик от первого лица. Фото можно поставить файлом img/portrait.svg.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="reviews">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">04 — Отзывы</p>
-          <h2>Отзывы</h2>
-          <p class="lede">Три примера, как может звучать блок. Это не реальные люди и не реальные цитаты. <span class="fish">рыба</span></p>
-        </header>
-        <div class="quotes">
-          <figure class="quote reveal">
-            <blockquote>
-              <p>Михаил собирает сложный сценарий в спокойный интерфейс и не теряет нить на ревью. С ним удобно спорить о задаче: он приходит с вариантами, а не с одним экраном.</p>
-            </blockquote>
-            <figcaption>
-              <strong>Имя Фамилия</strong>
-              <span>Head of Design</span>
-              <span><span class="fish">рыба</span></span>
-            </figcaption>
-          </figure>
-          <figure class="quote reveal">
-            <blockquote>
-              <p>На чекауте и финансовых сценариях важно довести флоу до конца. Михаил держит крайние состояния и разговаривает с разработкой на одном языке.</p>
-            </blockquote>
-            <figcaption>
-              <strong>Имя Фамилия</strong>
-              <span>Head of Product</span>
-              <span><span class="fish">рыба</span></span>
-            </figcaption>
-          </figure>
-          <figure class="quote reveal">
-            <blockquote>
-              <p>Сильный продуктовый дизайнер рядом с командой: помогает формулировать задачу, быстро проверяет гипотезу в макете и не прячется за процессом.</p>
-            </blockquote>
-            <figcaption>
-              <strong>Имя Фамилия</strong>
-              <span>Design Director</span>
-              <span><span class="fish">рыба</span></span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="artifacts">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">05 — Артефакты</p>
-          <h2>Дизайн-артефакты</h2>
-          <p class="lede">Палитра, тип, схемы, пустые состояния. Картинки нейтральные — их легко заменить файлами в папке img.</p>
-        </header>
-        <div class="gallery">
-          <figure class="reveal">
-            <img src="img/artifact-1.svg" width="1000" height="1000" alt="Заглушка: палитра" loading="lazy">
-            <figcaption>Палитра <span class="fish">рыба</span></figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="img/artifact-2.svg" width="1000" height="1000" alt="Заглушка: набор знаков" loading="lazy">
-            <figcaption>Знаки <span class="fish">рыба</span></figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="img/artifact-3.svg" width="1000" height="1000" alt="Заглушка: слайд с метрикой" loading="lazy">
-            <figcaption>Слайд <span class="fish">рыба</span></figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="img/artifact-4.svg" width="1000" height="1000" alt="Заглушка: пустое состояние" loading="lazy">
-            <figcaption>Пустое состояние <span class="fish">рыба</span></figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="img/artifact-5.svg" width="1000" height="1000" alt="Заглушка: схема сценария" loading="lazy">
-            <figcaption>Схема сценария <span class="fish">рыба</span></figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="img/artifact-6.svg" width="1000" height="1000" alt="Заглушка: типографический плакат" loading="lazy">
-            <figcaption>Типографика <span class="fish">рыба</span></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="wrap">
-        <header class="section-head reveal">
-          <p class="idx">06 — Контакты</p>
-          <h2>Контакты</h2>
-          <p class="lede">Ссылки временные. Поставьте свои Telegram, почту и резюме.</p>
-        </header>
-        <div class="contact-links reveal">
-          <a class="contact-link" href="https://t.me/username" target="_blank" rel="noopener noreferrer">
-            <span class="contact-name">Telegram
-              <svg class="arr" viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span class="contact-hint">t.me/username · замените ссылку</span>
-          </a>
-          <a class="contact-link" href="mailto:hello@example.com">
-            <span class="contact-name">Почта
-              <svg class="arr" viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span class="contact-hint">hello@example.com · замените адрес</span>
-          </a>
-          <a class="contact-link" href="files/cv.txt">
-            <span class="contact-name">Резюме
-              <svg class="arr" viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-            <span class="contact-hint">files/cv.txt · заглушка вместо PDF</span>
-          </a>
-        </div>
-      </div>
+    <section class="col block contact" id="contact">
+      <h2 class="center">Контакты</h2>
+      <p class="center sub">Ссылки временные. Поставьте свои Telegram, почту и резюме.</p>
+      <p class="contact-line"><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p class="contact-line"><a href="files/cv.txt">Резюме · заглушка</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>Михаил Дёмин · продуктовый дизайнер · Москва</p>
-      <p>© <span data-year>2026</span></p>
-    </div>
+    <p>Михаил Дёмин · Москва · © <span data-year>2026</span></p>
   </footer>
-  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+  <div class="dock">
+    <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M2 8.2 14 2.5 11.2 14 8.2 9.8 2 8.2Zm6.2 1.6 3.6-5.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Написать в тг
+    </a>
+    <a href="https://t.me/username" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.2 8.1 7 9.6l3.8-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Телеграм канал
+    </a>
+  </div>
   <script src="js/main.js"></script>
 </body>
 </html>
