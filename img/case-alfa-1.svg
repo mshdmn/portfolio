@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+    
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2C2420"/>
+        <stop offset="1" stop-color="#E8D5C4"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="1000" fill="url(#bg)"/>
+    <circle cx="720" cy="90" r="160" fill="#ffffff" opacity="0.08"/>
+    <circle cx="70" cy="960" r="120" fill="#000000" opacity="0.08"/>
+    
+    <rect x="86" y="48" width="628" height="904" rx="56" fill="#F7F4EE"/>
+    <rect x="292" y="68" width="216" height="28" rx="14" fill="#E6DFD4"/>
+    <text x="126" y="156" fill="#1B1814" opacity="1" font-size="44" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Обзор</text>
+        <rect x="126" y="200" width="260" height="180" rx="24" fill="#FFFFFF"/>
+        <rect x="404" y="200" width="270" height="180" rx="24" fill="#8A3A3A"/>
+        <text x="150" y="280" fill="#1B1814" opacity="1" font-size="28" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Карты</text><text x="428" y="280" fill="#F7F4EE" opacity="1" font-size="28" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Цели</text><rect x="126" y="410" width="548" height="132" rx="24" fill="#FFFFFF"/>
+<rect x="150" y="444" width="64" height="64" rx="18" fill="#8A3A3A"/>
+<text x="232" y="472" fill="#1B1814" opacity="1" font-size="28" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Платежи</text>
+<text x="232" y="506" fill="#6B645C" opacity="1" font-size="18" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="500" text-anchor="start">избранное</text>
+<rect x="126" y="558" width="548" height="132" rx="24" fill="#FFFFFF"/>
+<rect x="150" y="592" width="64" height="64" rx="18" fill="#8A3A3A"/>
+<text x="232" y="620" fill="#1B1814" opacity="1" font-size="28" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">История</text>
+<text x="232" y="654" fill="#6B645C" opacity="1" font-size="18" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="500" text-anchor="start">за неделю</text>
+    <rect x="332" y="900" width="136" height="8" rx="4" fill="#E0D8CC"/>
+    </svg>

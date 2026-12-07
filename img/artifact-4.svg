@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+        <rect width="1000" height="1000" fill="#F7F4EE"/>
+        <circle cx="500" cy="360" r="110" fill="#E7D9CC"/>
+        <circle cx="500" cy="340" r="34" fill="#8F4324"/>
+        <rect x="470" y="390" width="60" height="14" rx="7" fill="#8F4324"/>
+        <text x="500" y="560" fill="#1B1814" opacity="1" font-size="54" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="middle">Пока пусто</text><text x="500" y="620" fill="#6B645C" opacity="1" font-size="24" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="500" text-anchor="middle">Здесь будет пустое состояние</text><rect x="330" y="700" width="340" height="80" rx="40" fill="#1B1814"/><text x="500" y="750" fill="#F4F0E8" opacity="1" font-size="26" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="middle">Понятная кнопка</text></svg>

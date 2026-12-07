@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+        <rect width="1000" height="1000" fill="#F4F0E8"/>
+        <rect x="48" y="48" width="440" height="440" rx="28" fill="#F4F0E8" stroke="#1B1814" stroke-width="2"/>
+        <rect x="512" y="48" width="440" height="440" rx="28" fill="#1B1814"/>
+        <rect x="48" y="512" width="440" height="440" rx="28" fill="#8F4324"/>
+        <rect x="512" y="512" width="440" height="440" rx="28" fill="#5C564E"/>
+        <text x="80" y="430" fill="#1B1814" opacity="1" font-size="36" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Бумага</text><text x="544" y="430" fill="#F4F0E8" opacity="1" font-size="36" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Чернила</text><text x="80" y="894" fill="#F4F0E8" opacity="1" font-size="36" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Терракота</text><text x="544" y="894" fill="#F4F0E8" opacity="1" font-size="36" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-weight="700" text-anchor="start">Текст</text></svg>
