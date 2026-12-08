@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4ef"/>
+      <stop offset="1" stop-color="#d9e4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="360" fill="url(#w)"/>
+  <text x="64" y="210" fill="#161616" font-family="Liberation Sans, sans-serif" font-size="84" font-weight="700">Чекаут</text>
+  <circle cx="760" cy="180" r="36" fill="#2f6bff"/>
+</svg>
